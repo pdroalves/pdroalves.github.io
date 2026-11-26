@@ -53,6 +53,13 @@ conferences:
         url: "https://pdroalves.github.io/files/publications/2011-sbgf-tracamento-raios.bib"
 
 journal:
+  - year: "2027"
+    title: "Even Faster Fully Homomorphic Encryption: Sub Millisecond TFHE Bootstrapping on GPU"
+    venue: "IACR Transactions on Cryptographic Hardware and Embedded Systems (TCHES), Issue 1"
+    note: "To appear at CHES 2027. Joint work with Agnes Leroy, Andrei Stoian, Guillermo Oyarzun, Beka Barbakadze, Enzo Di Maria, and Jakub Klemsa."
+    links:
+      - type: "bibtex"
+        url: "https://pdroalves.github.io/files/publications/2027-tches-sub-ms-tfhe-bootstrapping.bib"
   - year: "2024"
     title: "Lattice-Based Homomorphic Encryption For Privacy-Preserving Smart Meter Data Analytics"
     venue: "The Computer Journal (Oxford University Press)"
